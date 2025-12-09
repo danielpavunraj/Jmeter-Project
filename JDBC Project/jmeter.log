@@ -1,0 +1,564 @@
+2025-12-09 11:37:05,395 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-12-09 11:37:05,416 INFO o.a.j.JMeter: Loading user properties from: C:\apache-jmeter-5.6.3\bin\user.properties
+2025-12-09 11:37:05,417 INFO o.a.j.JMeter: Loading system properties from: C:\apache-jmeter-5.6.3\bin\system.properties
+2025-12-09 11:37:05,424 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-12-09 11:37:05,424 INFO o.a.j.JMeter: Version 5.6.3
+2025-12-09 11:37:05,424 INFO o.a.j.JMeter: java.version=25
+2025-12-09 11:37:05,425 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2025-12-09 11:37:05,425 INFO o.a.j.JMeter: os.name=Windows 10
+2025-12-09 11:37:05,425 INFO o.a.j.JMeter: os.arch=amd64
+2025-12-09 11:37:05,426 INFO o.a.j.JMeter: os.version=10.0
+2025-12-09 11:37:05,426 INFO o.a.j.JMeter: file.encoding=UTF-8
+2025-12-09 11:37:05,426 INFO o.a.j.JMeter: java.awt.headless=true
+2025-12-09 11:37:05,426 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-12-09 11:37:05,426 INFO o.a.j.JMeter: Available Processors =4
+2025-12-09 11:37:05,443 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-12-09 11:37:05,443 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-12-09 11:37:05,444 INFO o.a.j.JMeter: JMeterHome=C:\apache-jmeter-5.6.3
+2025-12-09 11:37:05,444 INFO o.a.j.JMeter: user.dir  =C:\Users\Administrator\Documents\PerofrmanceTesting\Jmeter Capstone Project\JDBC Project
+2025-12-09 11:37:05,444 INFO o.a.j.JMeter: PWD       =C:\Users\Administrator\Documents\PerofrmanceTesting\Jmeter Capstone Project\JDBC Project
+2025-12-09 11:37:05,447 INFO o.a.j.JMeter: IP: 172.19.37.217 Name: 0ac2ba65271957b FullName: 172.19.37.217
+2025-12-09 11:37:05,460 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'C:\Users\Administrator\Documents\PerofrmanceTesting\Jmeter Capstone Project\JDBC Project\result\HtmlReport'
+2025-12-09 11:37:05,463 INFO o.a.j.s.FileServer: Default base='C:\Users\Administrator\Documents\PerofrmanceTesting\Jmeter Capstone Project\JDBC Project'
+2025-12-09 11:37:05,464 INFO o.a.j.s.FileServer: Set new base='C:\Users\Administrator\Documents\PerofrmanceTesting\Jmeter Capstone Project\JDBC Project'
+2025-12-09 11:37:05,878 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-12-09 11:37:05,904 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-12-09 11:37:05,909 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-12-09 11:37:05,914 INFO o.a.j.s.SaveService: Loading file: jdbcProject.jmx
+2025-12-09 11:37:06,039 INFO o.a.j.JMeter: Creating summariser <summary>
+2025-12-09 11:37:06,044 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2025-12-09 11:37:06,044 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: C:\Users\Administrator\Documents\PerofrmanceTesting\Jmeter Capstone Project\JDBC Project\result/report.jtl
+2025-12-09 11:37:06,044 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2025-12-09 11:37:06,045 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2025-12-09 11:37:06,050 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2025-12-09 11:37:06,053 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2025-12-09 11:37:06,059 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2025-12-09 11:37:06,059 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2025-12-09 11:37:06,059 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2025-12-09 11:37:06,059 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2025-12-09 11:37:06,059 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2025-12-09 11:37:06,059 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2025-12-09 11:37:06,060 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2025-12-09 11:37:06,064 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2025-12-09 11:37:06,065 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-09 11:37:06,065 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2025-12-09 11:37:06,065 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2025-12-09 11:37:06,065 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2025-12-09 11:37:06,065 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2025-12-09 11:37:06,065 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-09 11:37:06,066 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-09 11:37:06,066 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-09 11:37:06,066 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-09 11:37:06,067 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2025-12-09 11:37:06,067 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2025-12-09 11:37:06,067 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2025-12-09 11:37:06,068 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2025-12-09 11:37:06,068 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2025-12-09 11:37:06,068 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2025-12-09 11:37:06,085 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-12-09 11:37:06,086 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-12-09 11:37:06,087 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-12-09 11:37:06,094 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-12-09 11:37:06,094 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-12-09 11:37:06,173 INFO o.a.j.r.ClassFinder: Will scan jar C:\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-webdriver-4.13.0.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-12-09 11:37:06,189 INFO o.a.j.r.ClassFinder: Will scan jar C:\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-perfmon-2.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-12-09 11:37:06,197 INFO o.a.j.r.ClassFinder: Will scan jar C:\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-12-09 11:37:06,331 INFO o.a.j.r.ClassFinder: Will scan jar C:\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-casutg-3.1.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-12-09 11:37:06,395 ERROR o.a.j.p.j.c.DataSourceElement: JDBC data source already defined for: sampleDatabase
+2025-12-09 11:37:06,395 ERROR o.a.j.p.j.c.DataSourceElement: JDBC data source already defined for: sampleDatabase
+2025-12-09 11:37:06,395 ERROR o.a.j.p.j.c.DataSourceElement: JDBC data source already defined for: sampleDatabase
+2025-12-09 11:37:06,406 INFO o.a.j.JMeter: Running test (1765260426405)
+2025-12-09 11:37:06,433 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Response Time
+2025-12-09 11:37:06,434 INFO o.a.j.e.StandardJMeterEngine: Starting 10 threads for group Response Time.
+2025-12-09 11:37:06,434 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-12-09 11:37:06,434 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=10 ramp-up=10 delayedStart=false
+2025-12-09 11:37:06,442 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-12-09 11:37:06,442 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 2 : Through put
+2025-12-09 11:37:06,442 INFO o.a.j.e.StandardJMeterEngine: Starting 20 threads for group Through put.
+2025-12-09 11:37:06,442 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-12-09 11:37:06,442 INFO o.a.j.t.JMeterThread: Thread started: Response Time 1-1
+2025-12-09 11:37:06,442 INFO o.a.j.t.ThreadGroup: Starting thread group... number=2 threads=20 ramp-up=20 delayedStart=false
+2025-12-09 11:37:06,449 INFO o.a.j.t.ThreadGroup: Started thread group number 2
+2025-12-09 11:37:06,449 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 3 : Scalability
+2025-12-09 11:37:06,449 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group Scalability.
+2025-12-09 11:37:06,449 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-12-09 11:37:06,449 INFO k.a.j.t.AbstractSimpleThreadGroup: Starting thread group number 3 threads 100
+2025-12-09 11:37:06,480 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-12-09 11:37:06,480 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-12-09 11:37:06,480 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-12-09 11:37:06,480 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-12-09 11:37:06,487 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-1
+2025-12-09 11:37:06,513 INFO k.a.j.t.AbstractSimpleThreadGroup: Started thread group number 3
+2025-12-09 11:37:06,513 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-12-09 11:37:06,524 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-1
+2025-12-09 11:37:06,952 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-2
+2025-12-09 11:37:07,207 INFO o.a.j.t.JMeterThread: Thread is done: Response Time 1-1
+2025-12-09 11:37:07,207 INFO o.a.j.t.JMeterThread: Thread finished: Response Time 1-1
+2025-12-09 11:37:07,443 INFO o.a.j.t.JMeterThread: Thread started: Response Time 1-2
+2025-12-09 11:37:07,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-3
+2025-12-09 11:37:07,502 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-2
+2025-12-09 11:37:07,568 INFO o.a.j.t.JMeterThread: Thread is done: Response Time 1-2
+2025-12-09 11:37:07,568 INFO o.a.j.t.JMeterThread: Thread finished: Response Time 1-2
+2025-12-09 11:37:07,952 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-4
+2025-12-09 11:37:08,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-5
+2025-12-09 11:37:08,478 INFO o.a.j.t.JMeterThread: Thread started: Response Time 1-3
+2025-12-09 11:37:08,509 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-3
+2025-12-09 11:37:08,572 INFO o.a.j.t.JMeterThread: Thread is done: Response Time 1-3
+2025-12-09 11:37:08,572 INFO o.a.j.t.JMeterThread: Thread finished: Response Time 1-3
+2025-12-09 11:37:08,952 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-6
+2025-12-09 11:37:09,449 INFO o.a.j.t.JMeterThread: Thread started: Response Time 1-4
+2025-12-09 11:37:09,452 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-7
+2025-12-09 11:37:09,511 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-4
+2025-12-09 11:37:09,585 INFO o.a.j.t.JMeterThread: Thread is done: Response Time 1-4
+2025-12-09 11:37:09,585 INFO o.a.j.t.JMeterThread: Thread finished: Response Time 1-4
+2025-12-09 11:37:09,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-8
+2025-12-09 11:37:10,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-9
+2025-12-09 11:37:10,452 INFO o.a.j.t.JMeterThread: Thread started: Response Time 1-5
+2025-12-09 11:37:10,515 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-5
+2025-12-09 11:37:10,520 INFO o.a.j.t.JMeterThread: Thread is done: Response Time 1-5
+2025-12-09 11:37:10,520 INFO o.a.j.t.JMeterThread: Thread finished: Response Time 1-5
+2025-12-09 11:37:10,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-10
+2025-12-09 11:37:11,452 INFO o.a.j.t.JMeterThread: Thread started: Response Time 1-6
+2025-12-09 11:37:11,452 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-11
+2025-12-09 11:37:11,512 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-6
+2025-12-09 11:37:11,528 INFO o.a.j.t.JMeterThread: Thread is done: Response Time 1-6
+2025-12-09 11:37:11,529 INFO o.a.j.t.JMeterThread: Thread finished: Response Time 1-6
+2025-12-09 11:37:11,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-12
+2025-12-09 11:37:12,450 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-13
+2025-12-09 11:37:12,456 INFO o.a.j.t.JMeterThread: Thread started: Response Time 1-7
+2025-12-09 11:37:12,514 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-7
+2025-12-09 11:37:12,611 INFO o.a.j.t.JMeterThread: Thread is done: Response Time 1-7
+2025-12-09 11:37:12,611 INFO o.a.j.t.JMeterThread: Thread finished: Response Time 1-7
+2025-12-09 11:37:12,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-14
+2025-12-09 11:37:13,452 INFO o.a.j.t.JMeterThread: Thread started: Response Time 1-8
+2025-12-09 11:37:13,452 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-15
+2025-12-09 11:37:13,513 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-8
+2025-12-09 11:37:13,522 INFO o.a.j.t.JMeterThread: Thread is done: Response Time 1-8
+2025-12-09 11:37:13,522 INFO o.a.j.t.JMeterThread: Thread finished: Response Time 1-8
+2025-12-09 11:37:13,952 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-16
+2025-12-09 11:37:14,452 INFO o.a.j.t.JMeterThread: Thread started: Response Time 1-9
+2025-12-09 11:37:14,452 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-17
+2025-12-09 11:37:14,513 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-9
+2025-12-09 11:37:14,590 INFO o.a.j.t.JMeterThread: Thread is done: Response Time 1-9
+2025-12-09 11:37:14,590 INFO o.a.j.t.JMeterThread: Thread finished: Response Time 1-9
+2025-12-09 11:37:14,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-18
+2025-12-09 11:37:15,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-19
+2025-12-09 11:37:15,478 INFO o.a.j.t.JMeterThread: Thread started: Response Time 1-10
+2025-12-09 11:37:15,516 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-10
+2025-12-09 11:37:15,586 INFO o.a.j.t.JMeterThread: Thread is done: Response Time 1-10
+2025-12-09 11:37:15,586 INFO o.a.j.t.JMeterThread: Thread finished: Response Time 1-10
+2025-12-09 11:37:15,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-20
+2025-12-09 11:37:16,517 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-11
+2025-12-09 11:37:17,516 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-12
+2025-12-09 11:37:18,520 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-13
+2025-12-09 11:37:19,516 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-14
+2025-12-09 11:37:20,520 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-15
+2025-12-09 11:37:21,519 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-16
+2025-12-09 11:37:22,518 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-17
+2025-12-09 11:37:23,519 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-18
+2025-12-09 11:37:24,520 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-19
+2025-12-09 11:37:25,518 INFO o.a.j.t.JMeterThread: Thread started: Through put 2-20
+2025-12-09 11:37:30,003 INFO o.a.j.r.Summariser: summary +  32970 in 00:00:24 = 1397.3/s Avg:    19 Min:     0 Max:   682 Err:     0 (0.00%) Active: 40 Started: 50 Finished: 10
+2025-12-09 11:37:36,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-21
+2025-12-09 11:37:36,952 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-22
+2025-12-09 11:37:37,450 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-23
+2025-12-09 11:37:37,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-24
+2025-12-09 11:37:38,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-25
+2025-12-09 11:37:38,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-26
+2025-12-09 11:37:39,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-27
+2025-12-09 11:37:39,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-28
+2025-12-09 11:37:40,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-29
+2025-12-09 11:37:40,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-30
+2025-12-09 11:37:41,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-31
+2025-12-09 11:37:41,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-32
+2025-12-09 11:37:42,450 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-33
+2025-12-09 11:37:42,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-34
+2025-12-09 11:37:43,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-35
+2025-12-09 11:37:43,950 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-36
+2025-12-09 11:37:44,450 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-37
+2025-12-09 11:37:44,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-38
+2025-12-09 11:37:45,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-39
+2025-12-09 11:37:45,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-40
+2025-12-09 11:38:00,000 INFO o.a.j.r.Summariser: summary +  41779 in 00:00:30 = 1392.6/s Avg:    37 Min:     0 Max:   192 Err:     0 (0.00%) Active: 60 Started: 70 Finished: 10
+2025-12-09 11:38:00,000 INFO o.a.j.r.Summariser: summary =  74749 in 00:00:54 = 1394.7/s Avg:    29 Min:     0 Max:   682 Err:     0 (0.00%)
+2025-12-09 11:38:06,450 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-41
+2025-12-09 11:38:06,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-42
+2025-12-09 11:38:07,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-43
+2025-12-09 11:38:07,950 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-44
+2025-12-09 11:38:08,450 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-45
+2025-12-09 11:38:08,950 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-46
+2025-12-09 11:38:09,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-47
+2025-12-09 11:38:09,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-48
+2025-12-09 11:38:10,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-49
+2025-12-09 11:38:10,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-50
+2025-12-09 11:38:11,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-51
+2025-12-09 11:38:11,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-52
+2025-12-09 11:38:12,450 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-53
+2025-12-09 11:38:12,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-54
+2025-12-09 11:38:13,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-55
+2025-12-09 11:38:13,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-56
+2025-12-09 11:38:14,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-57
+2025-12-09 11:38:14,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-58
+2025-12-09 11:38:15,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-59
+2025-12-09 11:38:15,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-60
+2025-12-09 11:38:30,002 INFO o.a.j.r.Summariser: summary +  38894 in 00:00:30 = 1296.4/s Avg:    55 Min:     0 Max:   244 Err:     0 (0.00%) Active: 80 Started: 90 Finished: 10
+2025-12-09 11:38:30,003 INFO o.a.j.r.Summariser: summary = 113643 in 00:01:24 = 1359.4/s Avg:    38 Min:     0 Max:   682 Err:     0 (0.00%)
+2025-12-09 11:38:36,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-61
+2025-12-09 11:38:36,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-62
+2025-12-09 11:38:37,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-63
+2025-12-09 11:38:37,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-64
+2025-12-09 11:38:38,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-65
+2025-12-09 11:38:38,950 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-66
+2025-12-09 11:38:39,450 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-67
+2025-12-09 11:38:39,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-68
+2025-12-09 11:38:40,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-69
+2025-12-09 11:38:40,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-70
+2025-12-09 11:38:41,450 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-71
+2025-12-09 11:38:41,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-72
+2025-12-09 11:38:42,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-73
+2025-12-09 11:38:42,950 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-74
+2025-12-09 11:38:43,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-75
+2025-12-09 11:38:43,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-76
+2025-12-09 11:38:44,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-77
+2025-12-09 11:38:44,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-78
+2025-12-09 11:38:45,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-79
+2025-12-09 11:38:45,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-80
+2025-12-09 11:39:00,000 INFO o.a.j.r.Summariser: summary +  39491 in 00:00:30 = 1316.5/s Avg:    70 Min:     0 Max:   293 Err:     0 (0.00%) Active: 100 Started: 110 Finished: 10
+2025-12-09 11:39:00,001 INFO o.a.j.r.Summariser: summary = 153134 in 00:01:54 = 1348.1/s Avg:    46 Min:     0 Max:   682 Err:     0 (0.00%)
+2025-12-09 11:39:06,454 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-81
+2025-12-09 11:39:06,952 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-82
+2025-12-09 11:39:07,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-83
+2025-12-09 11:39:07,950 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-84
+2025-12-09 11:39:08,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-85
+2025-12-09 11:39:08,952 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-86
+2025-12-09 11:39:09,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-87
+2025-12-09 11:39:09,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-88
+2025-12-09 11:39:10,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-89
+2025-12-09 11:39:10,950 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-90
+2025-12-09 11:39:11,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-91
+2025-12-09 11:39:11,950 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-92
+2025-12-09 11:39:12,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-93
+2025-12-09 11:39:12,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-94
+2025-12-09 11:39:13,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-95
+2025-12-09 11:39:13,950 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-96
+2025-12-09 11:39:14,452 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-97
+2025-12-09 11:39:14,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-98
+2025-12-09 11:39:15,451 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-99
+2025-12-09 11:39:15,951 INFO o.a.j.t.JMeterThread: Thread started: Scalability 3-100
+2025-12-09 11:39:30,000 INFO o.a.j.r.Summariser: summary +  31852 in 00:00:30 = 1061.7/s Avg:   105 Min:     0 Max:   724 Err:     0 (0.00%) Active: 120 Started: 130 Finished: 10
+2025-12-09 11:39:30,000 INFO o.a.j.r.Summariser: summary = 184986 in 00:02:24 = 1288.2/s Avg:    57 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:40:00,001 INFO o.a.j.r.Summariser: summary +  33565 in 00:00:30 = 1118.8/s Avg:   106 Min:     0 Max:   516 Err:     0 (0.00%) Active: 120 Started: 130 Finished: 10
+2025-12-09 11:40:00,002 INFO o.a.j.r.Summariser: summary = 218551 in 00:02:54 = 1259.0/s Avg:    64 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:40:30,000 INFO o.a.j.r.Summariser: summary +  31990 in 00:00:30 = 1066.4/s Avg:   112 Min:     0 Max:   411 Err:     0 (0.00%) Active: 120 Started: 130 Finished: 10
+2025-12-09 11:40:30,001 INFO o.a.j.r.Summariser: summary = 250541 in 00:03:24 = 1230.6/s Avg:    70 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:41:00,001 INFO o.a.j.r.Summariser: summary +  30807 in 00:00:30 = 1026.9/s Avg:   116 Min:     0 Max:   529 Err:     0 (0.00%) Active: 120 Started: 130 Finished: 10
+2025-12-09 11:41:00,002 INFO o.a.j.r.Summariser: summary = 281348 in 00:03:54 = 1204.4/s Avg:    75 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:41:30,000 INFO o.a.j.r.Summariser: summary +  30350 in 00:00:30 = 1011.7/s Avg:   118 Min:     0 Max:   436 Err:     0 (0.00%) Active: 120 Started: 130 Finished: 10
+2025-12-09 11:41:30,001 INFO o.a.j.r.Summariser: summary = 311698 in 00:04:24 = 1182.5/s Avg:    80 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:42:00,000 INFO o.a.j.r.Summariser: summary +  29246 in 00:00:30 =  974.9/s Avg:   122 Min:     0 Max:   527 Err:     0 (0.00%) Active: 120 Started: 130 Finished: 10
+2025-12-09 11:42:00,001 INFO o.a.j.r.Summariser: summary = 340944 in 00:04:54 = 1161.3/s Avg:    83 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:42:16,451 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-45
+2025-12-09 11:42:16,451 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-45
+2025-12-09 11:42:16,453 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-37
+2025-12-09 11:42:16,453 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-7
+2025-12-09 11:42:16,453 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-37
+2025-12-09 11:42:16,453 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-7
+2025-12-09 11:42:16,454 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-39
+2025-12-09 11:42:16,454 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-39
+2025-12-09 11:42:16,454 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-35
+2025-12-09 11:42:16,454 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-35
+2025-12-09 11:42:16,455 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-55
+2025-12-09 11:42:16,455 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-55
+2025-12-09 11:42:16,456 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-64
+2025-12-09 11:42:16,456 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-64
+2025-12-09 11:42:16,462 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-85
+2025-12-09 11:42:16,462 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-85
+2025-12-09 11:42:16,463 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-59
+2025-12-09 11:42:16,463 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-59
+2025-12-09 11:42:16,463 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-62
+2025-12-09 11:42:16,463 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-62
+2025-12-09 11:42:16,464 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-15
+2025-12-09 11:42:16,464 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-15
+2025-12-09 11:42:16,467 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-38
+2025-12-09 11:42:16,467 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-38
+2025-12-09 11:42:16,467 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-100
+2025-12-09 11:42:16,468 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-100
+2025-12-09 11:42:16,469 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-36
+2025-12-09 11:42:16,469 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-36
+2025-12-09 11:42:16,476 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-61
+2025-12-09 11:42:16,476 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-61
+2025-12-09 11:42:16,477 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-50
+2025-12-09 11:42:16,477 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-50
+2025-12-09 11:42:16,477 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-92
+2025-12-09 11:42:16,477 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-92
+2025-12-09 11:42:16,478 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-42
+2025-12-09 11:42:16,478 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-42
+2025-12-09 11:42:16,480 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-21
+2025-12-09 11:42:16,480 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-21
+2025-12-09 11:42:16,480 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-30
+2025-12-09 11:42:16,480 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-30
+2025-12-09 11:42:16,481 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-63
+2025-12-09 11:42:16,481 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-63
+2025-12-09 11:42:16,484 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-88
+2025-12-09 11:42:16,484 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-88
+2025-12-09 11:42:16,484 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-81
+2025-12-09 11:42:16,484 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-81
+2025-12-09 11:42:16,485 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-29
+2025-12-09 11:42:16,485 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-29
+2025-12-09 11:42:16,485 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-32
+2025-12-09 11:42:16,485 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-32
+2025-12-09 11:42:16,489 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-79
+2025-12-09 11:42:16,489 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-79
+2025-12-09 11:42:16,489 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-94
+2025-12-09 11:42:16,489 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-94
+2025-12-09 11:42:16,490 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-2
+2025-12-09 11:42:16,490 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-2
+2025-12-09 11:42:16,490 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-16
+2025-12-09 11:42:16,490 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-16
+2025-12-09 11:42:16,491 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-82
+2025-12-09 11:42:16,491 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-82
+2025-12-09 11:42:16,493 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-28
+2025-12-09 11:42:16,493 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-28
+2025-12-09 11:42:16,493 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-13
+2025-12-09 11:42:16,493 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-13
+2025-12-09 11:42:16,494 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-73
+2025-12-09 11:42:16,494 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-73
+2025-12-09 11:42:16,494 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-25
+2025-12-09 11:42:16,494 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-25
+2025-12-09 11:42:16,494 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-44
+2025-12-09 11:42:16,494 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-44
+2025-12-09 11:42:16,495 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-51
+2025-12-09 11:42:16,495 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-51
+2025-12-09 11:42:16,495 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-69
+2025-12-09 11:42:16,495 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-69
+2025-12-09 11:42:16,495 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-52
+2025-12-09 11:42:16,495 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-52
+2025-12-09 11:42:16,495 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-12
+2025-12-09 11:42:16,496 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-12
+2025-12-09 11:42:16,496 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-60
+2025-12-09 11:42:16,496 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-60
+2025-12-09 11:42:16,496 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-70
+2025-12-09 11:42:16,496 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-70
+2025-12-09 11:42:16,497 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-93
+2025-12-09 11:42:16,497 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-93
+2025-12-09 11:42:16,501 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-71
+2025-12-09 11:42:16,501 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-71
+2025-12-09 11:42:16,502 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-46
+2025-12-09 11:42:16,502 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-46
+2025-12-09 11:42:16,502 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-27
+2025-12-09 11:42:16,502 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-27
+2025-12-09 11:42:16,503 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-1
+2025-12-09 11:42:16,503 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-1
+2025-12-09 11:42:16,503 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-26
+2025-12-09 11:42:16,503 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-26
+2025-12-09 11:42:16,503 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-72
+2025-12-09 11:42:16,504 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-72
+2025-12-09 11:42:16,504 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-20
+2025-12-09 11:42:16,504 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-20
+2025-12-09 11:42:16,504 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-67
+2025-12-09 11:42:16,504 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-67
+2025-12-09 11:42:16,505 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-17
+2025-12-09 11:42:16,505 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-17
+2025-12-09 11:42:16,505 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-89
+2025-12-09 11:42:16,505 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-89
+2025-12-09 11:42:16,505 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-76
+2025-12-09 11:42:16,505 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-76
+2025-12-09 11:42:16,505 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-95
+2025-12-09 11:42:16,505 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-95
+2025-12-09 11:42:16,506 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-19
+2025-12-09 11:42:16,506 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-19
+2025-12-09 11:42:16,506 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-5
+2025-12-09 11:42:16,506 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-5
+2025-12-09 11:42:16,506 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-83
+2025-12-09 11:42:16,506 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-83
+2025-12-09 11:42:16,507 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-96
+2025-12-09 11:42:16,507 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-96
+2025-12-09 11:42:16,507 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-8
+2025-12-09 11:42:16,507 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-8
+2025-12-09 11:42:16,510 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-86
+2025-12-09 11:42:16,510 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-86
+2025-12-09 11:42:16,510 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-11
+2025-12-09 11:42:16,510 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-11
+2025-12-09 11:42:16,510 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-48
+2025-12-09 11:42:16,511 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-48
+2025-12-09 11:42:16,511 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-68
+2025-12-09 11:42:16,511 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-68
+2025-12-09 11:42:16,511 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-33
+2025-12-09 11:42:16,511 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-33
+2025-12-09 11:42:16,511 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-47
+2025-12-09 11:42:16,511 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-47
+2025-12-09 11:42:16,518 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-97
+2025-12-09 11:42:16,518 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-97
+2025-12-09 11:42:16,518 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-84
+2025-12-09 11:42:16,518 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-84
+2025-12-09 11:42:16,518 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-75
+2025-12-09 11:42:16,518 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-75
+2025-12-09 11:42:16,519 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-58
+2025-12-09 11:42:16,519 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-58
+2025-12-09 11:42:16,519 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-98
+2025-12-09 11:42:16,519 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-98
+2025-12-09 11:42:16,519 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-22
+2025-12-09 11:42:16,519 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-22
+2025-12-09 11:42:16,519 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-49
+2025-12-09 11:42:16,519 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-49
+2025-12-09 11:42:16,520 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-31
+2025-12-09 11:42:16,520 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-31
+2025-12-09 11:42:16,520 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-90
+2025-12-09 11:42:16,520 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-90
+2025-12-09 11:42:16,520 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-6
+2025-12-09 11:42:16,520 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-6
+2025-12-09 11:42:16,523 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-3
+2025-12-09 11:42:16,523 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-3
+2025-12-09 11:42:16,523 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-66
+2025-12-09 11:42:16,523 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-66
+2025-12-09 11:42:16,524 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-74
+2025-12-09 11:42:16,524 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-57
+2025-12-09 11:42:16,524 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-74
+2025-12-09 11:42:16,524 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-57
+2025-12-09 11:42:16,524 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-34
+2025-12-09 11:42:16,524 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-34
+2025-12-09 11:42:16,524 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-56
+2025-12-09 11:42:16,524 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-56
+2025-12-09 11:42:16,525 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-18
+2025-12-09 11:42:16,525 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-87
+2025-12-09 11:42:16,525 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-87
+2025-12-09 11:42:16,525 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-18
+2025-12-09 11:42:16,525 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-24
+2025-12-09 11:42:16,525 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-24
+2025-12-09 11:42:16,525 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-10
+2025-12-09 11:42:16,525 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-10
+2025-12-09 11:42:16,526 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-23
+2025-12-09 11:42:16,526 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-23
+2025-12-09 11:42:16,526 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-80
+2025-12-09 11:42:16,526 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-80
+2025-12-09 11:42:16,526 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-54
+2025-12-09 11:42:16,526 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-54
+2025-12-09 11:42:16,526 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-77
+2025-12-09 11:42:16,526 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-77
+2025-12-09 11:42:16,526 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-78
+2025-12-09 11:42:16,527 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-78
+2025-12-09 11:42:16,527 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-4
+2025-12-09 11:42:16,527 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-4
+2025-12-09 11:42:16,527 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-14
+2025-12-09 11:42:16,527 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-14
+2025-12-09 11:42:16,527 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-9
+2025-12-09 11:42:16,527 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-9
+2025-12-09 11:42:16,527 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-53
+2025-12-09 11:42:16,528 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-53
+2025-12-09 11:42:16,528 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-40
+2025-12-09 11:42:16,528 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-40
+2025-12-09 11:42:16,528 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-99
+2025-12-09 11:42:16,528 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-41
+2025-12-09 11:42:16,528 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-99
+2025-12-09 11:42:16,528 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-41
+2025-12-09 11:42:16,529 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-65
+2025-12-09 11:42:16,529 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-65
+2025-12-09 11:42:16,529 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-43
+2025-12-09 11:42:16,529 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-43
+2025-12-09 11:42:16,529 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Scalability 3-91
+2025-12-09 11:42:16,529 INFO o.a.j.t.JMeterThread: Thread finished: Scalability 3-91
+2025-12-09 11:42:30,001 INFO o.a.j.r.Summariser: summary +  40071 in 00:00:30 = 1335.7/s Avg:    56 Min:     0 Max:   492 Err:     0 (0.00%) Active: 20 Started: 130 Finished: 110
+2025-12-09 11:42:30,001 INFO o.a.j.r.Summariser: summary = 381015 in 00:05:24 = 1177.4/s Avg:    80 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:43:00,001 INFO o.a.j.r.Summariser: summary +  57639 in 00:00:30 = 1921.2/s Avg:    10 Min:     0 Max:    82 Err:     0 (0.00%) Active: 20 Started: 130 Finished: 110
+2025-12-09 11:43:00,001 INFO o.a.j.r.Summariser: summary = 438654 in 00:05:54 = 1240.6/s Avg:    71 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:43:30,001 INFO o.a.j.r.Summariser: summary +  52891 in 00:00:30 = 1763.0/s Avg:    11 Min:     0 Max:   176 Err:     0 (0.00%) Active: 20 Started: 130 Finished: 110
+2025-12-09 11:43:30,002 INFO o.a.j.r.Summariser: summary = 491545 in 00:06:24 = 1281.4/s Avg:    65 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:44:00,000 INFO o.a.j.r.Summariser: summary +  56223 in 00:00:30 = 1874.2/s Avg:    10 Min:     0 Max:   107 Err:     0 (0.00%) Active: 20 Started: 130 Finished: 110
+2025-12-09 11:44:00,000 INFO o.a.j.r.Summariser: summary = 547768 in 00:06:54 = 1324.4/s Avg:    59 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:44:30,000 INFO o.a.j.r.Summariser: summary +  59109 in 00:00:30 = 1970.3/s Avg:    10 Min:     0 Max:    98 Err:     0 (0.00%) Active: 20 Started: 130 Finished: 110
+2025-12-09 11:44:30,000 INFO o.a.j.r.Summariser: summary = 606877 in 00:07:24 = 1368.1/s Avg:    54 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:45:00,002 INFO o.a.j.r.Summariser: summary +  55722 in 00:00:30 = 1857.3/s Avg:    10 Min:     0 Max:    69 Err:     0 (0.00%) Active: 20 Started: 130 Finished: 110
+2025-12-09 11:45:00,003 INFO o.a.j.r.Summariser: summary = 662599 in 00:07:54 = 1399.1/s Avg:    50 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:45:30,002 INFO o.a.j.r.Summariser: summary +  57921 in 00:00:30 = 1930.7/s Avg:    10 Min:     0 Max:    75 Err:     0 (0.00%) Active: 20 Started: 130 Finished: 110
+2025-12-09 11:45:30,002 INFO o.a.j.r.Summariser: summary = 720520 in 00:08:24 = 1430.7/s Avg:    47 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:46:00,000 INFO o.a.j.r.Summariser: summary +  55922 in 00:00:30 = 1864.2/s Avg:    10 Min:     0 Max:    80 Err:     0 (0.00%) Active: 20 Started: 130 Finished: 110
+2025-12-09 11:46:00,000 INFO o.a.j.r.Summariser: summary = 776442 in 00:08:54 = 1455.1/s Avg:    45 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:46:30,000 INFO o.a.j.r.Summariser: summary +  54717 in 00:00:30 = 1823.9/s Avg:    10 Min:     0 Max:   278 Err:     0 (0.00%) Active: 20 Started: 130 Finished: 110
+2025-12-09 11:46:30,000 INFO o.a.j.r.Summariser: summary = 831159 in 00:09:24 = 1474.7/s Avg:    42 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:47:00,001 INFO o.a.j.r.Summariser: summary +  56865 in 00:00:30 = 1895.4/s Avg:    10 Min:     0 Max:    96 Err:     0 (0.00%) Active: 20 Started: 130 Finished: 110
+2025-12-09 11:47:00,002 INFO o.a.j.r.Summariser: summary = 888024 in 00:09:54 = 1496.0/s Avg:    40 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:47:06,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-3
+2025-12-09 11:47:06,443 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-3
+2025-12-09 11:47:06,446 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-9
+2025-12-09 11:47:06,447 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-9
+2025-12-09 11:47:06,448 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-16
+2025-12-09 11:47:06,448 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-16
+2025-12-09 11:47:06,450 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-8
+2025-12-09 11:47:06,450 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-8
+2025-12-09 11:47:06,450 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-4
+2025-12-09 11:47:06,450 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-4
+2025-12-09 11:47:06,450 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-18
+2025-12-09 11:47:06,450 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-18
+2025-12-09 11:47:06,450 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-1
+2025-12-09 11:47:06,450 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-1
+2025-12-09 11:47:06,450 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-20
+2025-12-09 11:47:06,450 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-20
+2025-12-09 11:47:06,451 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-12
+2025-12-09 11:47:06,451 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-12
+2025-12-09 11:47:06,451 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-19
+2025-12-09 11:47:06,451 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-6
+2025-12-09 11:47:06,451 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-6
+2025-12-09 11:47:06,451 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-19
+2025-12-09 11:47:06,451 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-11
+2025-12-09 11:47:06,452 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-11
+2025-12-09 11:47:06,452 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-7
+2025-12-09 11:47:06,452 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-7
+2025-12-09 11:47:06,452 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-14
+2025-12-09 11:47:06,452 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-14
+2025-12-09 11:47:06,452 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-17
+2025-12-09 11:47:06,452 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-17
+2025-12-09 11:47:06,452 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-10
+2025-12-09 11:47:06,452 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-10
+2025-12-09 11:47:06,452 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-5
+2025-12-09 11:47:06,452 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-5
+2025-12-09 11:47:06,452 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-15
+2025-12-09 11:47:06,452 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-15
+2025-12-09 11:47:06,453 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-13
+2025-12-09 11:47:06,453 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Through put 2-2
+2025-12-09 11:47:06,453 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-13
+2025-12-09 11:47:06,453 INFO o.a.j.t.JMeterThread: Thread finished: Through put 2-2
+2025-12-09 11:47:06,453 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-12-09 11:47:06,468 INFO o.a.j.r.Summariser: summary +  12665 in 00:00:06 = 1958.4/s Avg:    10 Min:     0 Max:    76 Err:     0 (0.00%) Active: 0 Started: 130 Finished: 130
+2025-12-09 11:47:06,469 INFO o.a.j.r.Summariser: summary = 900689 in 00:10:00 = 1501.0/s Avg:    40 Min:     0 Max:   724 Err:     0 (0.00%)
+2025-12-09 11:47:06,469 INFO o.a.j.JMeter: Generating Dashboard
+2025-12-09 11:47:06,469 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2025-12-09 11:47:06,484 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2025-12-09 11:47:25,601 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2025-12-09 11:47:25,601 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2025-12-09 11:47:25,603 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2025-12-09 11:47:25,603 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2025-12-09 11:47:25,632 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2025-12-09 11:47:25,633 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2025-12-09 11:47:25,633 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2025-12-09 11:47:25,633 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2025-12-09 11:47:30,415 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2025-12-09 11:47:30,444 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2025-12-09 11:47:30,444 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2025-12-09 11:47:30,444 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2025-12-09 11:47:35,161 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2025-12-09 11:47:35,174 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 6304823 samples
+2025-12-09 11:47:35,174 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2025-12-09 11:47:35,174 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2025-12-09 11:47:35,174 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2025-12-09 11:47:35,175 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2025-12-09 11:47:35,175 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2025-12-09 11:47:35,175 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2025-12-09 11:47:35,180 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2025-12-09 11:47:35,189 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2025-12-09 11:47:35,189 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2025-12-09 11:47:35,189 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2025-12-09 11:47:35,189 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 15862920 samples
+2025-12-09 11:47:35,189 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 3172584 samples
+2025-12-09 11:47:35,189 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 1057528 samples
+2025-12-09 11:47:35,190 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 1057528 samples produced in 28s 678 ms on channel 0
+2025-12-09 11:47:35,190 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2025-12-09 11:47:35,273 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2025-12-09 11:47:35,273 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2025-12-09 11:47:35,273 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2025-12-09 11:47:35,274 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2025-12-09 11:47:35,274 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to C:\Users\Administrator\Documents\PerofrmanceTesting\Jmeter Capstone Project\JDBC Project\result\HtmlReport\statistics.json
+2025-12-09 11:47:35,323 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2025-12-09 11:47:35,326 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: C:\Users\Administrator\Documents\PerofrmanceTesting\Jmeter Capstone Project\JDBC Project\result\HtmlReport
+2025-12-09 11:47:35,463 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: C:\Users\Administrator\Documents\PerofrmanceTesting\Jmeter Capstone Project\JDBC Project\result\HtmlReport, creating folder structure
+2025-12-09 11:47:35,466 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\apache-jmeter-5.6.3\bin\report-template' to 'C:\Users\Administrator\Documents\PerofrmanceTesting\Jmeter Capstone Project\JDBC Project\result\HtmlReport', got message: C:\Users\Administrator\Documents\PerofrmanceTesting\Jmeter Capstone Project\JDBC Project\result\HtmlReport, found non empty folder with following content [C:\Users\Administrator\Documents\PerofrmanceTesting\Jmeter Capstone Project\JDBC Project\result\HtmlReport\statistics.json], will be ignored
+2025-12-09 11:47:35,862 INFO o.a.j.JMeter: Dashboard generated
